@@ -1,0 +1,6 @@
+pymupdf>=1.23.0
+Pillow>=10.0.0
+ebooklib>=0.18
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+reportlab>=4.0.0
